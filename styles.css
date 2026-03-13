@@ -1,0 +1,769 @@
+*{
+    padding:0;
+    margin:0;
+    background-color: black;
+    color: white;
+     box-sizing: border-box;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.main{
+    display: flex;
+    gap:5px;
+
+}
+
+ .searchbar{
+    display: flex;
+    overflow: hidden;
+    
+ }
+ .nav{
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    gap:2vw;
+    flex-wrap: wrap;
+    width:100%;
+    padding: 10px;
+ }
+ .nav img{
+    height:20px;
+ }
+
+
+.searchbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:1rem;
+    margin-left: 6vw;
+}
+.searchbar *{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.searchbar img{
+   height:30px;
+}
+.searchbar input{
+   border: none;
+}
+.searchbar ,.searchbar * {
+    background-color:#121212;
+    padding:3px;
+    border-radius: 50px;
+ }
+input:focus {
+    outline: none;   /* removes the browser default outline */
+    border: none;    /* optional: removes border if browser changes it */
+    box-shadow: none; /* removes glow in some browsers */
+}
+#logo img{
+    height:40px; 
+}
+img{
+    background-color: transparent;
+    transition: transform 0.2s ease-in-out;
+}
+
+img:hover {
+  transform: scale(1.1);
+}
+#homebtn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:40px;
+    width:40px;
+    background-color: #121212;
+    border-radius: 50%;
+}
+#bell{
+    height:40px;
+    width:40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #121212;
+    border-radius: 50%;
+}
+#profile{
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgb(47, 170, 47);
+    border-radius: 50%;
+ }
+.left{
+    flex: 0 0 25%;
+    height:80vh;
+    border: 1px solid transparent ;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items:flex-start;
+    gap:5px;
+    background-color: #121212;
+    /* display: none; */
+    
+ }
+ .left *{
+    background-color: #121212;
+    width:100%;
+ }
+ 
+ .home *{
+    font-size: 1.5vw;
+     font-weight: bolder;  
+ }
+ .home{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    padding:10px;
+    gap:10px;
+    
+ }
+ @media (max-width:600px) {
+    .home{
+        
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid transparent;
+        border-radius: 15px;
+        gap:10px;
+    }
+
+ }
+ .home span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:40px;
+    width:40px;
+    border-radius:50%;
+    border: 1px solid transparent  ; 
+    background-color: #1f1f1f;
+    cursor: pointer;
+    padding:10px;
+ }
+ .home span img{
+    height: 30px;
+    width: 30px;
+    background-color: transparent;
+ }
+ .item{
+    /* margin:5px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+    box-sizing: border-box;
+    padding: .3vw;
+ }
+ /* .item,.item *{
+    background-color: #121212;
+ }  */
+ .item img{
+    height:5vw;
+    width: 5vw;
+    border: 1px solid transparent;
+    border-radius: 10%;
+ }
+ .item div{
+    display: flex;
+    flex-direction: column;
+ }
+ .item:hover{
+    background-color: #272525;
+    cursor: pointer;
+ }
+ .item *{
+    background-color: transparent;
+ }
+ .mname{
+    font-weight: bolder;
+ }
+ .mname,.desc {
+  max-width: 15vw;
+  /* display: inline-block; */
+  white-space: nowrap;       /* force single line */
+  overflow: hidden;          /* cut off overflow */
+  text-overflow: ellipsis;   /* show … */
+}
+.desc{
+   font-size: small ;
+   color:rgb(172, 168, 162);
+}
+ @media (max-width:600px) {
+    .item div{
+        display: none;
+    }
+    
+ }
+ .libitems{
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    gap:5px;
+ }
+ /* apply to the element that has overflow:auto */
+.libitems {
+  overflow: auto;
+  /* max-height: calc(100vh - 180px);   ensure the container is constrained so it can scroll */
+  scrollbar-width: 1px;             /* Firefox */
+  -ms-overflow-style: none;          /* IE 10+ / Edge Legacy */
+}
+
+/* Chrome, Edge, Safari (WebKit) */
+.libitems::-webkit-scrollbar {
+  width: 5px;    /* hide vertical scrollbar */
+  height: 5px;   /* hide horizontal scrollbar */
+}
+.libitems::-webkit-scrollbar-thumb {
+  background: rgba(99, 94, 94, 0.664);
+}
+.libitems::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* If you want to hide body scrollbar instead, use body selectors:
+   body { overflow: auto; }
+   body::-webkit-scrollbar { width: 0; }
+*/
+.right *{
+   display: flex;
+   background-color: #121212;
+}
+.right{
+    flex: 1;
+    height:80vh;
+    border: solid transparent 1px;
+    border-radius: 10px;
+    display: flex;
+    gap:5px;
+ }
+ .right1{
+   flex: 1;
+   border: 1px solid transparent;
+   border-top-left-radius: 15px;;
+   border-top-right-radius: 15px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   overflow: auto;
+ }
+ 
+ #playhead{
+   height:80%;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   gap:1vh;
+   
+ }
+ #playhead div:nth-child(2)
+{
+   font-size: 3vw;;
+   font-weight: bolder;
+  /*width: 14%; 
+  border: 1px solid #ccc;
+  max-height: 13vw;;
+  text-align: center;
+  white-space: nowrap;  
+  overflow: hidden;
+  text-overflow: ellipsis; */
+} .head {
+   display: flex;
+   width: 100%;
+   max-width: 100%;
+   align-items: center;
+   flex-direction: column;
+   /* padding: 1vw; */
+ }
+ #innerhead{
+   display: flex;
+   align-items: center;
+   gap:1vw;
+   width: 100%;
+   max-width: 100%;
+   padding: 2vw;;
+   border: 1px solid transparent;
+   border-top-left-radius: 15px;;
+   border-top-right-radius: 15px;
+   /* overflow: hidden; */
+
+ }
+ #innerhead img{
+   height:13vw;
+   width: 13vw;;
+   border-radius: 5px;
+ }
+ #innerhead ,#innerhead *{
+   background-color: #4b3693;
+   font-size: 1vw;;
+ }
+ #butbar{
+   width: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: space-around;
+   gap:2vw;
+   padding: 1vw;;
+   background-image: linear-gradient(to bottom, #4b3693, transparent);;
+
+ }
+ #sticker{
+   width: 100%;
+   display: flex;
+   flex-direction: column;
+   position: sticky;
+      top: 0;
+ }
+ #butbar img,#butbar div,#butbar span{
+   height:30px;
+   background-color: transparent;
+ }
+ #butbar div{
+   cursor: pointer;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+ }
+ #butbar div:nth-child(1){
+   background-color: rgb(47, 170, 47);;
+   height: 40px;
+   width: 40px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 50%;
+   
+ }
+ #butbar div:last-child{
+   font-size: 1.3vw;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap:1vw;
+ }
+ #butbarsearch img,#butbarlist img{
+   height: 20px!important;
+   width: 20px!important;
+ }
+ .playitem{
+   flex:1;
+   display: flex;
+   align-items: center;
+   /* justify-content: center; */
+   width: 100%;
+   padding:.2vw 1vw;
+   gap: 1vw;
+ }
+ .playitem:hover{
+   background-color: #272525;
+   cursor: pointer;
+ }
+ .playitem *{
+   background-color: transparent;
+ }
+ .playitem img{
+   height: 4vw;
+ }
+ #playitemcard{
+   display: flex;
+   align-items: center;
+   justify-content:space-between;
+   width: 100%;
+
+ }
+ #playitemcard div:first-child{
+   display: flex;
+   flex-direction: column;
+ }
+ .playitem *{
+   color: rgb(172, 168, 162);
+   font-size: medium;
+ }
+ #sname{
+   color:white;
+   display: inline-block;
+   max-width: 10vw;
+   white-space: nowrap;
+   overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: bold;
+ }
+ .songs{
+   display: flex;
+   flex-direction: column;
+   width: 100%;
+ }
+ #topper{
+   border-bottom: 1px solid black;
+   position: sticky;
+      top: 60px;
+ }
+ .right1 {
+  overflow: auto;
+  /* max-height: calc(100vh - 180px);   ensure the container is constrained so it can scroll */
+  scrollbar-width: 1px;             /* Firefox */
+  -ms-overflow-style: none;          /* IE 10+ / Edge Legacy */
+}
+
+/* Chrome, Edge, Safari (WebKit) */
+.right1::-webkit-scrollbar {
+   margin-top: 20px;
+  width: 5px;    /* hide vertical scrollbar */
+  height: 5px;   /* hide horizontal scrollbar */
+}
+.right1::-webkit-scrollbar-thumb {
+  background: rgba(92, 89, 89, 0.123);
+}
+.right1::-webkit-scrollbar-track {
+  background: transparent;
+}
+.right2{
+   flex: 0 0 30%;
+   display: flex;
+   flex-direction: column;
+   gap:.2vw;
+   border-top-left-radius: 15px;;
+   border-top-right-radius: 15px;
+   background-color: transparent;
+   overflow: auto;
+}
+#right2-0{
+   padding: 1vw;
+   border-top-left-radius: 15px;;
+   border-top-right-radius: 15px;
+}
+#right2-0 {
+   font-weight: bold;
+   font-size: 1.5vw;
+   display: flex;
+   /* align-items: center; */
+   justify-content: center;
+   flex-direction: column;
+}
+#right2-0 img{
+   height:100%;
+   width: 100%;
+   border-radius:1vw;
+}
+#right2-0 div:nth-child(2){
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+}
+#right2-1{
+   padding: 1vw;
+   display: flex;
+   flex-direction: column;
+   
+}
+#right2-1 div:last-child{
+   margin-top: 1vw;;
+   font-size: small;
+   color: rgb(172, 168, 162);
+}
+#right2-1 div:first-child{
+   font-weight: bold;
+   font-size: 1.5vw;
+}
+#right2-1 div:nth-child(2){
+   color:rgb(194, 194, 185);
+}
+#right2-2{
+   padding: 1vw;
+   display: flex;
+   flex-direction: column;
+   height: 100%;
+   
+}
+#right2-2>div:first-child{
+   font-weight: bold;
+   font-size: 1.5vw;
+}
+#Qitem{
+   font-size: small;
+   display: flex;
+   align-items: center;
+   gap:1vw;
+   margin-top: 1vw;
+   padding: 5px;
+   border-radius: 10px;
+   background-color: #1f1f1f;
+}
+#Qitem:hover{
+   background-color: #272525;
+   cursor: pointer;
+   
+   
+}
+#Qitem div{
+   display: flex;
+   flex-direction: column;
+}
+#Qitem img{
+   height: 4vw;
+   width: 4vw;
+   border-radius: .4vw;
+}
+#Qitem *{
+   background-color: transparent;
+}
+#stickyright2{
+   position: sticky;
+   top:0;
+   padding-top: 1vw;
+   padding-bottom: 1vw;
+}
+ .right2 {
+  overflow: auto;
+  scrollbar-width: 1px;      
+  -ms-overflow-style: none;       
+}
+
+/* Chrome, Edge, Safari (WebKit) */
+.right2::-webkit-scrollbar {
+   margin-top: 20px;
+  width: 5px;    /* hide vertical scrollbar */
+  height: 5px;   /* hide horizontal scrollbar */
+}
+.right2::-webkit-scrollbar-thumb {
+  background: rgba(92, 89, 89, 0.123);
+}
+.right2::-webkit-scrollbar-track {
+  background: transparent;
+}
+.footer{
+   height:10vh;
+   display: flex;
+   align-items: center;
+   justify-content: space-around;
+}
+#playbar{
+   display:flex;
+   flex-direction:column;
+   align-items: center;
+   justify-content: center;
+}
+#playbarbuts{
+   display: flex;
+   flex-direction: row;
+   align-items: center  ;
+   justify-content: space-around;
+   width: 100%;
+   
+}
+#playbarbuts div:nth-child(3){
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color: rgb(78, 78, 78);
+   height:30px;
+   width:30px;
+   cursor: pointer;
+   border-radius: 50%;
+}
+#playbartime{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   gap:1vw;
+    
+}
+.footer img{
+   height:15px;
+   width:15px;
+}
+#playbaritem{
+   display: flex;
+   align-items: center;
+   gap:1vw;
+   background-color: #121212;
+   padding:0.1vw  .1vw;
+   border-radius: 4px;
+}
+#playbaritem div{
+   width:6vw;
+   overflow: hidden;
+   white-space: nowrap;
+   text-overflow: ellipsis;
+}
+#playbaritem img{
+   height:30px;
+   width:30px;
+   border-radius: 10%;
+}
+#playbaritem *{
+   background-color: transparent;
+}
+#playbartime div:nth-child(2){
+  position: relative;
+   height: 5px;
+   width: 20vw;
+   border-radius: 5px;
+   background: linear-gradient(to right, white 0%, #aaa2a2 0%);
+}
+#playbartime div:nth-child(2) div{
+   position :absolute;
+   background-color: orange;
+   height:10px;
+   width: 10px;;
+   border-radius: 50%;
+   top:-2.5px;
+   left:0%;
+   transform: translateX(-50%);
+   transition: left 0.5s;
+}
+#volbar{
+   background-color: white;
+   height: 5px;
+   width: 10vw;
+   border-radius: 5px;
+   position: relative;
+   background: linear-gradient(to right, white 50%, #aaa2a2 50%);
+}
+#voldot{
+   position: absolute;
+   height:10px;
+   width: 10px;
+   background-color: orange;
+   border-radius: 50%;
+   top:-2px;
+   left:50%;
+   transform: translateX(-50%);
+   transition: left 0.5s;
+}
+#volume{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap:1vw;
+}
+
+
+/* playlist page design */
+
+.yourplaylist{
+   display: flex;
+   flex-direction: column;
+   gap:10px;
+   padding: 10px;
+}
+
+.pcard{
+   width:200px;
+   border-radius: 5px;;
+   position: relative;
+   padding: 10px;;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   overflow: hidden;
+   background-color: #272525;
+   /* width:fit-content */
+}
+.pcard *{
+   background-color: #272525;
+}
+.pcard img{
+object-fit: contain;
+width:180px;
+height:180px;
+border-radius: 5px;;
+}
+
+.pcard img:hover {
+  transform: none;
+}
+.pcard div{
+   border-radius: 5px;;
+   width: 100%;
+   padding: 5px 10px;
+   font-weight: bolder;
+}
+#playbtn{
+   position: absolute;
+   top: 150px;
+   right: 20px;
+   background-color: rgb(47, 170, 47);
+   height: 30px;
+   width: 30px;
+   border-radius: 50%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   cursor: pointer;
+   opacity: 0;
+   transform: translateY(30px);
+   transition: all 0.3s ease-in-out;
+}
+.pcard:hover #playbtn {
+  opacity: 1;
+  transform: translateY(0);
+}
+.pcard:hover ,.pcard:hover *{
+   cursor: pointer;
+   background-color: #3b3838;
+   transform: scale(1.01);
+}
+#playbtn img{
+   height: 15px;
+   width: 15px;
+   background-color: transparent;
+}
+.playlistcards{
+   width: 100%;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 10px;
+}
+@media (max-width:600px) {
+   .right2{
+      display: none;
+   }
+   
+}
+.playlistsection{
+   display: flex;
+   flex-direction: column;
+   gap:10px;
+   padding: 10px;
+   border-top-left-radius: 15px;;
+   border-top-right-radius: 15px;
+   overflow: auto;
+}
+.playlistsection {
+  overflow: auto;
+  /* max-height: calc(100vh - 180px);   ensure the container is constrained so it can scroll */
+  scrollbar-width: 1px;             /* Firefox */
+  -ms-overflow-style: none;          /* IE 10+ / Edge Legacy */
+}
+
+/* Chrome, Edge, Safari (WebKit) */
+.playlistsection::-webkit-scrollbar {
+   margin-top: 20px;
+  width: 5px;    /* hide vertical scrollbar */
+  height: 5px;   /* hide horizontal scrollbar */
+}
+.playlistsection::-webkit-scrollbar-thumb {
+  background: rgba(92, 89, 89, 0.123);
+}
+.playlistsection::-webkit-scrollbar-track {
+  background: transparent;
+}

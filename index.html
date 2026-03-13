@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="nav" >
+        <div id="logo"><img src="assets/logo.svg" alt="logo"></div>
+        <div id="homebtn"><img src="assets/home.svg" alt=""></div>
+        <div class="searchbar">
+            <div><img src="assets/search.svg" alt=""></div>
+            <input type="text" placeholder="What do you want to play?"></input>
+            <div><img src="assets/browse.svg" alt=""></div>
+        </div>
+        <div id="bell" style="margin-left: auto;"><img src="assets/bellicon.svg" alt=""></div>
+        <div id="profile">B</div>
+    </div>
+    <div class="main">
+        <div class="left" style="">
+            <div class="home">
+                <span id="libtoggle"><img src="assets/libtoggleopen.svg" alt=""></span>
+                <div>Your Library</div>
+                <span><img src="assets/addicon.svg" alt=""></span>
+                <!-- <div><img src="assets/home.svg" alt="home"></div>
+                <div><img src="assets/libtoggleclose.svg" alt="lib"></div> -->
+            </div>
+            <div class="libitems">
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/demo.webp" alt="img">
+                    <div>
+                        <span class="mname">Chunni meri rang de lalaria meri rang de lalari</span>
+                        <span class="desc">Playlist • Bharat Kumar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right" >
+            <!-- now playing part -->
+            <div class="right1" style="display:none">
+                <div class="head">
+                    <div id="innerhead">
+                        <img src="assets/liked-songs.jpg" alt="">
+                        <div id="playhead">
+                            <div>Playlist</div>
+                            <div id="playname">Liked Songs Lorem ipsum dolor </div>
+                            <div>Bharat • 26 songs </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div id="sticker">
+                    <div id="butbar">
+                        <div id="butbarplay">
+                            <img src="assets/play.svg" alt="">
+                        </div>
+                        <div id="butbarshuffle"><img src="assets/shuffle.svg" alt=""></div>
+                        <div id="butbardownload"><img src="assets/download.svg" alt=""></div>
+                        <div id="butbarsearch" style="margin-left: auto;"><img src="assets/search.svg" alt=""></div>
+                        <div id="butbarlist"><span>List</span><img src="assets/list.svg" alt=""></div>
+
+                    </div>
+                    <div id="topper" class="playitem">
+                        <div id="num">#</div>
+                        <div>Title</div>
+                        <div id="playitemcard">
+                            <div style="visibility: hidden;"><span id="sname">Chunni meri rang de lalaria meri rang de
+                                    lalari</span>
+                            </div>
+                            <div>Album</div>
+                            <div>Date added</div>
+                            <div><img style="height: 15px;width:15px" src="assets/clock.svg" alt=""></div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="songs">
+
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunnde lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                    <div class="playitem">
+                        <div id="num">1</div>
+                        <img src="assets/demo.webp" alt="img">
+                        <div id="playitemcard">
+                            <div><span id="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span id="sdesc">Bharat Kumar</span>
+                            </div>
+                            <div>album name</div>
+                            <div>Jun 29,2015</div>
+                            <div>10:10</div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- playlist part -->
+             <div class="playlistsection">
+            <div class="yourplaylist">
+                <h2>Your Playlists</h2>
+                <div class="playlistcards">
+                    <div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalaria</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div>
+                    <div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div><div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div><div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div><div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div><div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="yourplaylist">
+                <h2>Explore Playlists</h2>
+                <div class="playlistcards">
+                    <div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalaria</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div>
+                    <div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div><div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div><div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div><div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div><div class="pcard">
+                        <img src="assets/demo.webp" alt="img">
+                        <div class="pname">Chunni meri rang de lalaria meri rang de lalari</div>
+                        <div id="playbtn"><img src="assets/play.svg" alt=""></div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="right2" style="">
+                <div id="right2-0">
+                    <div id="stickyright2">Playing • PlayList Name</div>
+                    <div><img src="assets/demo.webp" alt=""></div>
+                </div>
+                <div id="right2-1">
+                    <div>About the Artist</div>
+                    <div>• Karan Aujla</div>
+                    <div id="aboutartist">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex asperiores
+                        corporis voluptatibus? Quidem delectus perspiciatis voluptatem exercitationem
+                        aliquid eos possimusorem ipsum dolor, sit amet consectetur adipisicing elit. Ex asperiores
+                        corporis voluptatibus? Quidem delectus perspiciatis voluptatem exercitationem
+                        aliquid eos possimus!</div>
+                </div>
+                <div id="right2-2">
+                    <div>Next in Queue</div>
+                    <div>
+                        <div id="Qitem">
+                            <img src="assets/demo.webp" alt="img">
+                            <div>
+                                <span class="sname">Chunni meri rang de lalaria meri rang de lalari</span>
+                                <span class="desc">Bharat Kumar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div>
+            <div id="playbaritem">
+                <img src="assets/demo.webp" alt="img">
+                <div>
+                    Chunni meri rang de lalaria meri rang de lalari
+                </div>
+            </div>
+        </div>
+        <div>
+            <div id="playbar">
+                <div id="playbarbuts">
+                    <div><img src="assets/shuffle.svg" alt=""></div>
+                    <div><img src="assets/backbutton.svg" alt=""></div>
+                    <div><img src="assets/play.svg" alt=""></div>
+                    <div><img src="assets/nextbutton.svg" alt=""></div>
+                    <div><img src="assets/playback.svg" alt=""></div>
+                </div>
+                <div id="playbartime">
+                    <div>0:00</div>
+                    <div><div id="dot"></div></div>
+                    <div>0:0</div>
+                    
+                </div>
+            </div>
+        </div>  
+        <div id="volume">
+            <div><img src="assets/volumebtn.svg" alt=""></div>
+            <div id="volbar"><div id="voldot"></div></div>
+        </div>
+    </div>
+    <script>
+
+        let c = document.getElementById("aboutartist").textContent.length;
+        // console.log(c);
+        if (c > 200) {
+            let str = document.getElementById("aboutartist").textContent;
+            str = str.substring(0, 200);
+            str = str + "...";
+            document.getElementById("aboutartist").textContent = str;
+        }
+        // console.log(c);
+        // let e = document.querySelector(".head");
+        // console.log(getComputedStyle(e).width);
+        // let d=document.getElementById("playname");
+        // console.log(getComputedStyle(d).width);
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
